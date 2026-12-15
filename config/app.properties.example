@@ -1,0 +1,5 @@
+# Salin file ini menjadi config/app.properties lalu ubah nilainya.
+# config/app.properties tidak ikut ke GitHub karena tercantum di .gitignore.
+
+# Jumlah angka di belakang koma pada hasil perhitungan.
+decimal.places=2
