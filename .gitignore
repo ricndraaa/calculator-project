@@ -1,0 +1,20 @@
+# Hasil kompilasi Java
+out/
+bin/
+*.class
+*.jar
+
+# Konfigurasi lokal dan credential (yang di-commit hanya file .example)
+config/app.properties
+.env
+*.key
+*.pem
+
+# Editor dan IDE
+.vscode/
+.idea/
+*.iml
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
